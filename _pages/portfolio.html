@@ -21,6 +21,7 @@ author_profile: true
   .research-highlights .research-section-title { margin: 1.8rem 0 .7rem; font-size: 1rem; scroll-margin-top: 5rem; }
   .research-highlights .research-summary { font-size: .9rem; line-height: 1.85; margin-bottom: 1.5rem; }
   .research-highlights .research-figures { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 1rem; margin: 1.3rem 0 2rem; }
+  .research-highlights .research-figures-stacked { grid-template-columns: minmax(0, 1fr); }
   .research-highlights .research-figure { display: block; width: auto; margin: 0; }
   .research-highlights .research-image { display: block; width: 100%; height: auto; border: 1px solid var(--global-border-color, #e0e3e5); border-radius: 6px; }
   .research-highlights .research-figures-paired .research-image { aspect-ratio: 4 / 5; object-fit: contain; background: #fff; }
@@ -76,7 +77,7 @@ author_profile: true
     {% if supplied_images.size > 0 or site.research_preview %}
     <div>
     {% if project.figure_title and project.figure_title != empty %}<h3 class="research-section-title">{{ project.figure_title | escape }}</h3>{% endif %}
-    <div class="research-figures{% if project.image_layout == 'paired' %} research-figures-paired{% endif %}" aria-label="Research images">
+    <div class="research-figures{% if project.image_layout == 'paired' %} research-figures-paired{% elsif project.image_layout == 'stacked' %} research-figures-stacked{% endif %}" aria-label="Research images">
       {% for figure in project.images %}
         {% if figure.src and figure.src != empty %}
         <figure class="research-figure">

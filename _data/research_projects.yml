@@ -133,10 +133,16 @@
     sharing. The simulation provides a visual testbed for inspecting payload
     motion, tracking error, and individual cable tensions during coordinated
     operation.
-  figure_title: "Cooperative transport simulation"
+  image_layout: stacked
+  figure_title: "Cooperative transport demonstrations"
   images:
     - src: "/images/research/nmpc-cooperative-transport.png"
       width: 1280
       height: 900
       alt: "Simulation of four quadrotors connected by red, blue, purple, and yellow cables to a shared suspended payload. An overlay displays the hover state, payload and target heights, position error, and individual cable tensions."
       caption: "Hover configuration of the four-quadrotor cooperative transport system. The overlay displays payload height, position error, and individual cable tensions. Click to view the full-size simulation snapshot."
+    - src: "/images/research/four-uav-cooperative-transport.gif"
+      width: 955
+      height: 479
+      alt: "Animated indoor demonstration of four quadrotors carrying a shared cable-suspended payload in a motion-capture laboratory."
+      caption: "Indoor four-quadrotor cooperative payload transport demonstration. Click to view the full-size animation."
